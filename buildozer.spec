@@ -17,6 +17,7 @@ fullscreen = 1
 android.permissions = INTERNET
 
 android.api = 35
+android.sdk_path = /usr/local/lib/android/sdk
 android.minapi = 23
 android.archs = arm64-v8a
 
